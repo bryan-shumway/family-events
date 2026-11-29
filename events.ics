@@ -4127,6 +4127,26 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Macy's Red Envelope Hunt: Free $10 Gift Card on December 5 & 6
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+UID:b4f5eb30ad7e4c78@shumway-family-events
+DESCRIPTION:Macy's is hiding red envelopes with free $10 gift cards in sto
+ res on December 5 and 6\, with no purchase required.\n\n⏰ PRO TIP: Go at
+  store opening\, as envelopes may run out. Check that your local Macy's (e
+ .g.\, Ross Park Mall) is participating\, and let Kai help search.\n👨‍
+ 👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 h
+ ttps://hip2save.com/deals/macys-store-event/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-store-event/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Macy's Red Envelope Hunt: Free $10 Gift Card on Dec
+ ember 5 & 6
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Home Depot Kids Workshop
 DTSTART:20261205T090000
 DTEND:20261205T120000
