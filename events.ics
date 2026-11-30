@@ -4090,6 +4090,23 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Target Cyber Monday: 40% Off Select LEGO Sets
+DTSTART;VALUE=DATE:20261130
+UID:44625edd8548d6f1@shumway-family-events
+DESCRIPTION:Today-only 40% off select LEGO sets at Target\, including kids
+ ' Creator and other themed sets.\n\n⏰ PRO TIP: Today only. Check for DUP
+ LO sets for Kai\; many Creator sets are 6+ with small parts\, so keep them
+  away from Callie.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\
+ n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/target-lego-sale/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/target-lego-sale/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Target Cyber Monday: 40% Off Select LEGO Sets
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE Michaels Kids Club Holiday Crafting Events
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
