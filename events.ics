@@ -4144,6 +4144,27 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:December Sales and Freebies: Free Santa Photos\, LEGO Builds\, and
+  Cookies
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+UID:f182230b73d37bd8@shumway-family-events
+DESCRIPTION:A monthly roundup of December store sales and freebies\, inclu
+ ding free Santa photos\, LEGO builds\, and cookies\, with a downloadable s
+ hopping calendar.\n\n⏰ PRO TIP: Roundup spans December\; confirm dates a
+ nd nearby participating stores for Santa photos\, and go early on a weekda
+ y to avoid lines.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n
+ \nSource: Hip2Save\n🔗 https://hip2save.com/deals/december-sales/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/december-sales/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: December Sales and Freebies: Free Santa Photos\, LE
+ GO Builds\, and Cookies
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Macy's Red Envelope Hunt: Free $10 Gift Card on December 5 & 6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
