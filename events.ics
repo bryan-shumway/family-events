@@ -4165,6 +4165,22 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:National Cookie Day: Where to Get Free Cookies (December 4)
+DTSTART;VALUE=DATE:20261204
+UID:20b8b702a30937f3@shumway-family-events
+DESCRIPTION:A roundup of free and cheap cookie offers for National Cookie 
+ Day on December 4.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\
+ n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/national-cookie-day/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/national-cookie-day/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: National Cookie Day: Where to Get Free Cookies (Dec
+ ember 4)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Macy's Red Envelope Hunt: Free $10 Gift Card on December 5 & 6
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
