@@ -4201,6 +4201,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Michaels Kids Club Holiday Crafting Events
+DTSTART;VALUE=DATE:20261205
+UID:d725b89d2c29d09a@shumway-family-events
+DESCRIPTION:Free holiday Kids Club crafts at participating Michaels stores
+  this weekend\, including ornaments\, holiday cards\, and cookie decoratin
+ g\, with supplies included and no registration required.\n\n⏰ PRO TIP: G
+ o early in the day for the best supply selection\; ornaments and cookie de
+ corating are easy for a 3-year-old with help.\n👨‍👩‍👧‍👦 C
+ ousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/
+ deals/michaels-kids-classes/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/michaels-kids-classes/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Michaels Kids Club Holiday Crafting Events
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Home Depot Kids Workshop
 DTSTART:20261205T090000
 DTEND:20261205T120000
