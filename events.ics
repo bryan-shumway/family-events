@@ -4277,6 +4277,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Woot Toy Sale: LEGO\, Paw Patrol\, Squishmallows\, Disney & More
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+UID:4c14161f8f6bba75@shumway-family-events
+DESCRIPTION:Woot toy sales with extra discounts via promo codes\, includin
+ g 25% off with PLAY through December 10\, while supplies last.\n\n⏰ PRO 
+ TIP: Use code PLAY for 25% off by Dec 10\; confirm delivery arrives before
+  Christmas.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSour
+ ce: Hip2Save\n🔗 https://hip2save.com/deals/woot-toys/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/woot-toys/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Woot Toy Sale: LEGO\, Paw Patrol\, Squishmallows\, 
+ Disney & More
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Barnes & Noble Black Friday Sale: 50% Off Hardcovers + Free $10 eG
  ift Card Per $100 Gift Card Spend
 DTSTART;VALUE=DATE:20261211
@@ -4573,6 +4592,24 @@ URL:https://playhouse.culturaldistrict.org/production/109274/yuletide-a-ho
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Coming up: Yuletide! A Holiday Spectacular
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Up to 40% Off LEGO Sets + Free Shipping at Macy's
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261211
+UID:d0a5f5f058308e5c@shumway-family-events
+DESCRIPTION:Friends & Family sale on select LEGO sets\, with free shipping
+  on orders of $25 or more through December 21.\n\n⏰ PRO TIP: Check for D
+ UPLO sets for Kai\; order well before Dec 21 to be safe for Christmas deli
+ very.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hi
+ p2Save\n🔗 https://hip2save.com/deals/macys-lego/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-lego/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Up to 40% Off LEGO Sets + Free Shipping at Macy's
 TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
