@@ -4277,6 +4277,26 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Target Deals of the Day: 40% Off LEGO Sets Today
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261225
+UID:171ffe03c74e0669@shumway-family-events
+DESCRIPTION:Target's rolling Deals of the Day include 40% off select LEGO 
+ building sets today (12/9)\, with 50% off select ride-on toys on 12/10 and
+  more deals through December 24.\n\n⏰ PRO TIP: LEGO deal ends today (12/
+ 9)\; 50% off ride-on toys starts 12/10\, a good fit for Kai. Check stock a
+ t the Cranberry Target before the deals sell out.\n👨‍👩‍👧‍
+ 👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2sav
+ e.com/deals/target-daily-deals/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/target-daily-deals/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Target Deals of the Day: 40% Off LEGO Sets Today
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Woot Toy Sale: LEGO\, Paw Patrol\, Squishmallows\, Disney & More
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
