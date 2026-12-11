@@ -4516,6 +4516,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Burger King Free Snoopy Holiday Beanies (100\,000 Giveaway)
+DTSTART;VALUE=DATE:20261214
+UID:6c07a6b315290865@shumway-family-events
+DESCRIPTION:Starting December 14 at 3 PM ET\, Burger King gives away 100\,
+ 000 free limited-edition Snoopy holiday beanies with no purchase necessary
+ .\n\n⏰ PRO TIP: Giveaway starts 3 PM ET Dec 14 and quantities are limite
+ d\, so check the BK app or call your nearest location early to confirm par
+ ticipation.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSour
+ ce: Hip2Save\n🔗 https://hip2save.com/deals/burger-king-beanie/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/burger-king-beanie/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Burger King Free Snoopy Holiday Beanies (100\,000 G
+ iveaway)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Breakfast with Santa
 DTSTART;VALUE=DATE:20261219
 UID:5bd098d898802e21@shumway-family-events
