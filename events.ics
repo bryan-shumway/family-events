@@ -4448,6 +4448,42 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Santa Christmas Printables (Letterhead and Gift Tags)
+DTSTART;VALUE=DATE:20261213
+UID:69848e6f913314a3@shumway-family-events
+DESCRIPTION:Free downloadable Santa letterhead and North Pole gift tags fo
+ r Christmas morning.\n\n⏰ PRO TIP: Print before Christmas Eve and let Ka
+ i help decorate the gift tags with stickers or crayons.\n👨‍👩‍
+ 👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://
+ hip2save.com/diy/printable-christmas-tags/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/diy/printable-christmas-tags/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Santa Christmas Printables (Letterhead and Gif
+ t Tags)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Charlie Brown Christmas Free on Apple TV
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+UID:59219309ce0f4b0d@shumway-family-events
+DESCRIPTION:Stream A Charlie Brown Christmas free on Apple TV with no subs
+ cription through December 13.\n\n⏰ PRO TIP: Today is the last day to str
+ eam. Short runtime (about 25 min) suits a 3-year-old's attention span.\n
+ 👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\
+ n🔗 https://hip2save.com/tips/charlie-brown-christmas/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/tips/charlie-brown-christmas/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: A Charlie Brown Christmas Free on Apple TV
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Western PA Model Railroad Holiday Show
 DTSTART:20261213T100000
 DTEND:20261213T170000
