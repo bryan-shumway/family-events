@@ -4484,6 +4484,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Melissa & Doug Wooden Ice Cream Cone Craft at Target
+DTSTART;VALUE=DATE:20261213
+UID:4e9527a83680d13a@shumway-family-events
+DESCRIPTION:Today from 12-4pm\, most Target stores host a holiday event wh
+ ere kids can personalize a Melissa & Doug wooden ice cream cone toy for $5
+ .\n\n⏰ PRO TIP: Today only\, 12-4pm\, $5. Go at noon and confirm your Ta
+ rget (e.g.\, Cranberry) is participating. Help Kai decorate and keep small
+  pieces away from Callie.\n\nSource: Hip2Save\n🔗 https://hip2save.com/d
+ eals/target-store-event/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/target-store-event/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Melissa & Doug Wooden Ice Cream Cone Craft at Targe
+ t
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Western PA Model Railroad Holiday Show
 DTSTART:20261213T100000
 DTEND:20261213T170000
