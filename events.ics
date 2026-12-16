@@ -4590,6 +4590,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Up to 70% Off Toys at Macy's (Disney\, Barbie\, Hot Wheels & More)
+DTSTART;VALUE=DATE:20261216
+UID:bde99661c8f76886@shumway-family-events
+DESCRIPTION:One-day sale on toys at Macys.com\, with up to 70% off Disney\
+ , Barbie\, Hot Wheels\, and other popular brands.\n\n⏰ PRO TIP: Today on
+ ly. Check Hot Wheels and Disney picks for age 3+ labels\, and confirm deli
+ very arrives before Christmas.\n👨‍👩‍👧‍👦 Cousin Friendly 
+ (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/macys-toy
+ s/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-toys/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Up to 70% Off Toys at Macy's (Disney\, Barbie\, Hot
+  Wheels & More)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Dunkin' Holiday Tote Bag with Half-Dozen Donut Purchase
 DTSTART;VALUE=DATE:20261218
 UID:432f8455c5ff95d4@shumway-family-events
