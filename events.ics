@@ -4590,6 +4590,24 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Dunkin' Holiday Tote Bag with Half-Dozen Donut Purchase
+DTSTART;VALUE=DATE:20261218
+UID:432f8455c5ff95d4@shumway-family-events
+DESCRIPTION:Free limited-edition holiday tote bag with a purchase of six o
+ r more donuts at Dunkin' on December 18\, while supplies last.\n\n⏰ PRO 
+ TIP: Go in the morning on 12/18\, as totes are while supplies last. Requir
+ es buying 6+ donuts.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12
+ )\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/dunkin-merch/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/dunkin-merch/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Dunkin' Holiday Tote Bag with Half-Dozen Donut
+  Purchase
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Breakfast with Santa
 DTSTART;VALUE=DATE:20261219
 UID:5bd098d898802e21@shumway-family-events
@@ -4704,6 +4722,44 @@ URL:https://hip2save.com/deals/macys-lego/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Coming up: Up to 40% Off LEGO Sets + Free Shipping at Macy's
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Squishy Toys from $7.99 at Macy's
+DTSTART;VALUE=DATE:20261221
+UID:f47e0d6d01aef2e3@shumway-family-events
+DESCRIPTION:Squishy toys from $7.99 on Macys.com\, suited to kids' stockin
+ g stuffers\; order by December 21 for Christmas delivery.\n\n⏰ PRO TIP: 
+ Order by 12/21 for Christmas delivery. Best for cousins or Kai with superv
+ ision\; keep away from Callie\, and check age labels.\n👨‍👩‍👧
+ ‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2
+ save.com/deals/macys-squishy-toys/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-squishy-toys/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Squishy Toys from $7.99 at Macy's
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Up to 70% Off Toys at Macy's (UNO\, SpongeBob\, Sonic & More)
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+UID:1b77772b8b540553@shumway-family-events
+DESCRIPTION:Up to 70% off select toys on Macys.com through December 24 or 
+ while supplies last.\n\n⏰ PRO TIP: Online sale\, while supplies last. Or
+ der early and check delivery dates before counting on Christmas arrival\; 
+ check age labels for small parts.\n👨‍👩‍👧‍👦 Cousin Friend
+ ly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/macys-
+ toys/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-toys/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Up to 70% Off Toys at Macy's (UNO\, SpongeBob\, Son
+ ic & More)
 TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
