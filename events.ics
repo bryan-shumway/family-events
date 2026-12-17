@@ -4609,6 +4609,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Up to 40% Off LEGO Sets at Macy's with Free Shipping
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261222
+UID:bfbc361a304affec@shumway-family-events
+DESCRIPTION:Select LEGO sets are up to 40% off\, and shipping is free on o
+ rders of $25 or more through December 21.\n\n⏰ PRO TIP: For Kai\, look f
+ or DUPLO sets\; many standard LEGO sets are 4+. Free shipping on $25+ thro
+ ugh Dec 21.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSour
+ ce: Hip2Save\n🔗 https://hip2save.com/deals/macys-lego/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-lego/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Up to 40% Off LEGO Sets at Macy's with Free Shippin
+ g
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Dunkin' Holiday Tote Bag with Half-Dozen Donut Purchase
 DTSTART;VALUE=DATE:20261218
 UID:432f8455c5ff95d4@shumway-family-events
