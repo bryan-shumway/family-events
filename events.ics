@@ -4646,6 +4646,24 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Krispy Kreme Doughnut on 12/18 (No Purchase Necessary)
+DTSTART;VALUE=DATE:20261218
+UID:9fdad9d6b0bbba4d@shumway-family-events
+DESCRIPTION:Krispy Kreme is giving away a free doughnut on December 18 wit
+ h no purchase required.\n\n⏰ PRO TIP: Arrive early — free giveaways dr
+ aw lines and doughnuts can run out.\n👨‍👩‍👧‍👦 Cousin Frie
+ ndly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/kris
+ py-kreme-coupon/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/krispy-kreme-coupon/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Krispy Kreme Doughnut on 12/18 (No Purchase Ne
+ cessary)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Breakfast with Santa
 DTSTART;VALUE=DATE:20261219
 UID:5bd098d898802e21@shumway-family-events
