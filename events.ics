@@ -4722,6 +4722,23 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free Mattel Toy & Game Demo at Target
+DTSTART;VALUE=DATE:20261220
+UID:158a8b8d19fedcee@shumway-family-events
+DESCRIPTION:Select Target stores host a free Mattel toy and game demo from
+  12 to 4 PM local time.\n\n⏰ PRO TIP: Demo is today only\, 12-4 PM at se
+ lect stores\; confirm your nearby Target (Cranberry/Wexford) participates 
+ before going.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSo
+ urce: Hip2Save\n🔗 https://hip2save.com/deals/target-store-event/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/target-store-event/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Mattel Toy & Game Demo at Target
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Western PA Model Railroad Holiday Show
 DTSTART:20261220T100000
 DTEND:20261220T170000
