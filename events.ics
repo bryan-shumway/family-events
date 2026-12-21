@@ -4817,6 +4817,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dunkin' Free Classic Donut with Any Drink Purchase
+DTSTART;VALUE=DATE:20261221
+UID:34b17a3079d751ef@shumway-family-events
+DESCRIPTION:Today only\, Dunkin' Rewards members (free to join) get a free
+  classic donut with any beverage purchase by activating the offer in the a
+ pp\; specialty and fancy donuts are excluded.\n\n⏰ PRO TIP: Today only: 
+ activate the offer in the Dunkin' Rewards app before ordering. Requires a 
+ drink purchase\; classic donuts only.\n👨‍👩‍👧‍👦 Cousin Fr
+ iendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/du
+ nkin-free-donut/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/dunkin-free-donut/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Dunkin' Free Classic Donut with Any Drink Purchase
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Up to 70% Off Toys at Macy's (UNO\, SpongeBob\, Sonic & More)
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
