@@ -4856,6 +4856,24 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Infantino My 1st Baby Tumblers: BOGO 50% Off at Target
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+UID:2ae1dba42f684f3e@shumway-family-events
+DESCRIPTION:Buy one\, get one 50% off Infantino baby tumblers at Target.co
+ m or in store through December 24.\n\n⏰ PRO TIP: Ends 12/24. Check Cranb
+ erry Target stock or order online to skip holiday crowds.\n\nSource: Hip2S
+ ave\n🔗 https://hip2save.com/deals/infantino-my-first-tumbler/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/infantino-my-first-tumbler/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Infantino My 1st Baby Tumblers: BOGO 50% Off at Tar
+ get
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Western PA Model Railroad Holiday Show
 DTSTART:20261226T100000
 DTEND:20261226T170000
