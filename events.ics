@@ -4874,6 +4874,23 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Catch Santa in My House Free Photo App
+DTSTART;VALUE=DATE:20261224
+UID:b3eec381e42a58aa@shumway-family-events
+DESCRIPTION:Free app that lets you take photo evidence of Santa visiting y
+ our own living room this Christmas.\n\n⏰ PRO TIP: Set it up Christmas Ev
+ e before bedtime so Kai can see Santa's 'visit' Christmas morning.\n👨
+ ‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n
+ 🔗 https://hip2save.com/deals/santa-photo-evidence/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/santa-photo-evidence/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Catch Santa in My House Free Photo App
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Western PA Model Railroad Holiday Show
 DTSTART:20261226T100000
 DTEND:20261226T170000
