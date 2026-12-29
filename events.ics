@@ -4927,6 +4927,42 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE Home Depot Kids Workshop: Build a Mini Claw Machine
+DTSTART;VALUE=DATE:20270102
+UID:4eba0b87dd892edd@shumway-family-events
+DESCRIPTION:Home Depot's free kids workshop on Saturday\, January 2\, 2027
+  has kids build a mini claw machine\; sign-up is required.\n\n⏰ PRO TIP:
+  Sign up now since it's this Saturday\; check age guidance\, and plan to h
+ elp Kai build. Confirm the store's start time.\n👨‍👩‍👧‍👦 
+ Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com
+ /deals/home-depot-kids-workshop/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/home-depot-kids-workshop/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: FREE Home Depot Kids Workshop: Build a Mini Claw Ma
+ chine
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FREE Winter Play Lodge Kids Workshop at Lowe's
+DTSTART;VALUE=DATE:20270116
+UID:3c3caf1f40e25cde@shumway-family-events
+DESCRIPTION:Lowe's offers a free weekend kids workshop where children buil
+ d a winter play lodge\; registration is required.\n\n⏰ PRO TIP: Register
+  early and check the store's time and age guidance\; Kai will likely need 
+ hands-on help.\n👨‍👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nS
+ ource: Hip2Save\n🔗 https://hip2save.com/deals/lowes-kids-workshop/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/lowes-kids-workshop/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: FREE Winter Play Lodge Kids Workshop at Lowe's
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pine Fashion & Wine Soiree (adults only)
 DTSTART:20270206T173000
 DTEND:20270206T200000
