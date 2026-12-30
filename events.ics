@@ -4946,6 +4946,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dunkin' Rewards Members Get Free Munchkins on January 8th
+DTSTART;VALUE=DATE:20270108
+UID:1b86cb9483725e27@shumway-family-events
+DESCRIPTION:Free signup for Dunkin' Rewards\; members get free Munchkins o
+ n January 8th plus ongoing drink and treat promos.\n\n⏰ PRO TIP: Join Du
+ nkin' Rewards beforehand and check the app for any purchase requirement. C
+ ut Munchkins into small pieces for Kai.\n👨‍👩‍👧‍👦 Cousin 
+ Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/
+ dunkin-rewards/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/dunkin-rewards/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Dunkin' Rewards Members Get Free Munchkins on Janua
+ ry 8th
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE Winter Play Lodge Kids Workshop at Lowe's
 DTSTART;VALUE=DATE:20270116
 UID:3c3caf1f40e25cde@shumway-family-events
