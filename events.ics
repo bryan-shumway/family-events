@@ -4927,6 +4927,43 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Macy's Toy Sale: Up to 80% Off Plus BOGO Free Offers
+DTSTART;VALUE=DATE:20261231
+UID:6b0690cf50d77d8f@shumway-family-events
+DESCRIPTION:Macy's has up to 80% off select toys\, with a final-day buy-on
+ e-get-one-free offer on stackable toy items today.\n\n⏰ PRO TIP: Ends to
+ day. Check age labels\, since small parts aren't safe for Callie.\n👨‍
+ 👩‍👧‍👦 Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 h
+ ttps://hip2save.com/deals/macys-toys/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/macys-toys/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Macy's Toy Sale: Up to 80% Off Plus BOGO Free Offer
+ s
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free Walgreens 8x10 Photo Print with Same-Day Pickup
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270103
+UID:372ac3ba8f4e142e@shumway-family-events
+DESCRIPTION:Use promo code CONFETTI at Walgreens.com with free same-day pi
+ ckup for a free 8x10 photo print\, limited to one per account.\n\n⏰ PRO 
+ TIP: Use code CONFETTI today for a photo of Kai and Callie\; choose same-d
+ ay pickup and check store closing time for New Year's Eve.\n\nSource: Hip2
+ Save\n🔗 https://hip2save.com/deals/walgreens-free-8x10/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/walgreens-free-8x10/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Free Walgreens 8x10 Photo Print with Same-Day Picku
+ p
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FREE Home Depot Kids Workshop: Build a Mini Claw Machine
 DTSTART;VALUE=DATE:20270102
 UID:4eba0b87dd892edd@shumway-family-events
