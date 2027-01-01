@@ -4983,6 +4983,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FREE Walgreens 8x10 Photo Print with Same-Day Pickup
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+UID:b2555cea33515dc4@shumway-family-events
+DESCRIPTION:A free 8x10 photo print with promo code CONFETTI and free same
+ -day pickup\, limited to one use per account\, through January 2.\n\n⏰ P
+ RO TIP: Print a photo of Kai and Callie. Use code CONFETTI with same-day p
+ ickup by Jan 2.\n\nSource: Hip2Save\n🔗 https://hip2save.com/deals/walgr
+ eens-free-8x10/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/walgreens-free-8x10/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: FREE Walgreens 8x10 Photo Print with Same-Day Picku
+ p
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dunkin' Rewards Members Get Free Munchkins on January 8th
 DTSTART;VALUE=DATE:20270108
 UID:1b86cb9483725e27@shumway-family-events
