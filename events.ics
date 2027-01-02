@@ -5038,6 +5038,25 @@ TRIGGER:-P6DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lowe's Ice Age Scavenger Hunt (Kids Get a Prize + 20% Off)
+DTSTART;VALUE=DATE:20270123
+UID:7cd445fbe6e90524@shumway-family-events
+DESCRIPTION:Lowe's in-store scavenger hunt starting January 23 where kids 
+ earn a prize\, with a 20% discount for shoppers through MyLowe's Rewards.\
+ n\n⏰ PRO TIP: Confirm your nearby Lowe's is participating and check priz
+ e supplies\; go early. Kai can hunt with help.\n👨‍👩‍👧‍👦 
+ Cousin Friendly (ages 8-12)\n\nSource: Hip2Save\n🔗 https://hip2save.com
+ /deals/lowes-rewards-program/
+TRANSP:TRANSPARENT
+URL:https://hip2save.com/deals/lowes-rewards-program/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coming up: Lowe's Ice Age Scavenger Hunt (Kids Get a Prize + 2
+ 0% Off)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pine Fashion & Wine Soiree (adults only)
 DTSTART:20270206T173000
 DTEND:20270206T200000
